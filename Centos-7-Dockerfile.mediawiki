@@ -1,6 +1,7 @@
 Here is a Dockerfile, respectively short note about packages required by idp_monitor when building Dockerfile on top of Centos 7 official image. [https://hub.docker.com/_/centos/](https://hub.docker.com/_/centos/)
 
-`
+
+```bash
 FROM centos:7
 
 MAINTAINER your-name@domain
@@ -14,4 +15,4 @@ RUN rpm -iUvh http://dl.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-8.n
     pip install CherryPy mechanize ;\
     pip install pysaml2 ;\
     pip list --format=columns
-`
+```
